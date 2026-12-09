@@ -39,6 +39,11 @@ let visitas = [
     var horario = document.getElementById("horario").value;
     var vagas = document.getElementById("vagas").value;
     var observacoes = document.getElementById("observacoes").value;
+    
+    if(vagas<0){
+        alert("VAGA NEGATIVA????")
+        return
+    }
 
     if(empresa === "" || cidade === "" || area === "" || data === "" || turma === "" || responsavel === "" || horario === "" || vagas === ""){
         alert("EI BOBÃO, COLOCA TODOS OS DADOS AI")
